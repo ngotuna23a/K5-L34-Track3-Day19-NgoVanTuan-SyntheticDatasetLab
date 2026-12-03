@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "model": "claude-haiku-4-5-20251001",
+  "planned_samples": 30,
+  "completed_responses": 30,
+  "accepted": 0,
+  "rejected": 30,
+  "api_errors_current": 0,
+  "not_attempted": 0,
+  "request_events_logged": 31,
+  "api_error_events_logged": 1,
+  "pass_rate": 0.0,
+  "tasks_with_both_pass_and_fail": 0,
+  "reasons": {
+    "invalid_json": 25,
+    "wrong_answer": 5
+  },
+  "usage": {
+    "input_tokens": 12648,
+    "output_tokens": 428,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "responses_missing_usage": 0,
+  "cost_usd_from_logged_usage": 0.014788,
+  "cost_note": "Ước tính theo usage đã lưu và giá trong run.json; không phải hóa đơn. Lỗi mạng có thể không có usage."
+}

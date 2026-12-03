@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "provider": "anthropic",
+  "created_at": "2026-12-03T13:55:50.360116+00:00",
+  "python_version": "3.13.9",
+  "endpoint": "https://api.anthropic.com/v1/messages",
+  "api_version": "2023-06-01",
+  "request_config": {
+    "model": "claude-haiku-4-5-20251001",
+    "max_tokens": 1536,
+    "thinking": {
+      "type": "enabled",
+      "budget_tokens": 1024
+    },
+    "output_config": {
+      "format": {
+        "type": "json_schema",
+        "schema": {
+          "type": "object",
+          "properties": {
+            "answer": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "answer"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "task_config": {
+    "count": 3,
+    "attempts": 3,
+    "start_seed": 0,
+    "level": "hard"
+  },
+  "planned_samples": 9,
+  "tasks_sha256": "381bd2d2a0022ca1c5510cb144f4ca5ba90a1d907f1d2ad7d8910cf9feca2f0c",
+  "source_sha256": {
+    "environment.py": "ea8a10f8c67e577e3485e1a36466a167ab4ffbf0da7f096e0cc35d151c1bd188",
+    "verifier.py": "1e351a3fc0196ee71eb425fa8caedba5a53a0732c7a964d59ec465a73352097d"
+  },
+  "pricing_usd_per_million": {
+    "input_tokens": 1.0,
+    "output_tokens": 5.0,
+    "cache_creation_input_tokens": 1.25,
+    "cache_read_input_tokens": 0.1
+  },
+  "pricing_checked_date": "2026-12-03",
+  "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing"
+}

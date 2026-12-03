@@ -1,0 +1,234 @@
+{
+  "source_runs": [
+    {
+      "path": "data/pilot",
+      "status": "complete",
+      "model": "claude-haiku-4-5-20251001",
+      "planned_samples": 30,
+      "completed_responses": 30,
+      "accepted": 0,
+      "rejected": 30,
+      "api_errors_current": 0,
+      "not_attempted": 0,
+      "request_events_logged": 31,
+      "api_error_events_logged": 1,
+      "pass_rate": 0.0,
+      "tasks_with_both_pass_and_fail": 0,
+      "reasons": {
+        "invalid_json": 25,
+        "wrong_answer": 5
+      },
+      "usage": {
+        "input_tokens": 12648,
+        "output_tokens": 428,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "responses_missing_usage": 0,
+      "cost_usd_from_logged_usage": 0.014788,
+      "cost_note": "Ước tính theo usage đã lưu và giá trong run.json; không phải hóa đơn. Lỗi mạng có thể không có usage.",
+      "task_config": {
+        "count": 10,
+        "attempts": 3,
+        "start_seed": 0,
+        "level": "hard"
+      },
+      "request_config": {
+        "model": "claude-haiku-4-5-20251001",
+        "max_tokens": 128,
+        "thinking": {
+          "type": "disabled"
+        }
+      }
+    },
+    {
+      "path": "data/pilot_easy_json",
+      "status": "complete",
+      "model": "claude-haiku-4-5-20251001",
+      "planned_samples": 30,
+      "completed_responses": 30,
+      "accepted": 0,
+      "rejected": 30,
+      "api_errors_current": 0,
+      "not_attempted": 0,
+      "request_events_logged": 30,
+      "api_error_events_logged": 0,
+      "pass_rate": 0.0,
+      "tasks_with_both_pass_and_fail": 0,
+      "reasons": {
+        "wrong_answer": 30
+      },
+      "usage": {
+        "input_tokens": 14898,
+        "output_tokens": 300,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "responses_missing_usage": 0,
+      "cost_usd_from_logged_usage": 0.016398,
+      "cost_note": "Ước tính theo usage đã lưu và giá trong run.json; không phải hóa đơn. Lỗi mạng có thể không có usage.",
+      "task_config": {
+        "count": 10,
+        "attempts": 3,
+        "start_seed": 0,
+        "level": "easy"
+      },
+      "request_config": {
+        "model": "claude-haiku-4-5-20251001",
+        "max_tokens": 128,
+        "thinking": {
+          "type": "disabled"
+        },
+        "output_config": {
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "answer": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "answer"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/pilot_thinking",
+      "status": "complete",
+      "model": "claude-haiku-4-5-20251001",
+      "planned_samples": 9,
+      "completed_responses": 9,
+      "accepted": 9,
+      "rejected": 0,
+      "api_errors_current": 0,
+      "not_attempted": 0,
+      "request_events_logged": 9,
+      "api_error_events_logged": 0,
+      "pass_rate": 1.0,
+      "tasks_with_both_pass_and_fail": 0,
+      "reasons": {
+        "correct_answer": 9
+      },
+      "usage": {
+        "input_tokens": 5310,
+        "output_tokens": 3466,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "responses_missing_usage": 0,
+      "cost_usd_from_logged_usage": 0.02264,
+      "cost_note": "Ước tính theo usage đã lưu và giá trong run.json; không phải hóa đơn. Lỗi mạng có thể không có usage.",
+      "task_config": {
+        "count": 3,
+        "attempts": 3,
+        "start_seed": 0,
+        "level": "hard"
+      },
+      "request_config": {
+        "model": "claude-haiku-4-5-20251001",
+        "max_tokens": 1536,
+        "thinking": {
+          "type": "enabled",
+          "budget_tokens": 1024
+        },
+        "output_config": {
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "answer": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "answer"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "data/calibration_small",
+      "status": "complete",
+      "model": "claude-haiku-4-5-20251001",
+      "planned_samples": 9,
+      "completed_responses": 9,
+      "accepted": 2,
+      "rejected": 7,
+      "api_errors_current": 0,
+      "not_attempted": 0,
+      "request_events_logged": 9,
+      "api_error_events_logged": 0,
+      "pass_rate": 0.2222222222222222,
+      "tasks_with_both_pass_and_fail": 1,
+      "reasons": {
+        "correct_answer": 2,
+        "wrong_answer": 7
+      },
+      "usage": {
+        "input_tokens": 4425,
+        "output_tokens": 80,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "responses_missing_usage": 0,
+      "cost_usd_from_logged_usage": 0.004825,
+      "cost_note": "Ước tính theo usage đã lưu và giá trong run.json; không phải hóa đơn. Lỗi mạng có thể không có usage.",
+      "task_config": {
+        "count": 3,
+        "attempts": 3,
+        "start_seed": 0,
+        "level": "easy",
+        "price_divisor": 1000
+      },
+      "request_config": {
+        "model": "claude-haiku-4-5-20251001",
+        "max_tokens": 128,
+        "thinking": {
+          "type": "disabled"
+        },
+        "output_config": {
+          "format": {
+            "type": "json_schema",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "answer": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "answer"
+              ],
+              "additionalProperties": false
+            }
+          }
+        }
+      }
+    }
+  ],
+  "completed_responses": 78,
+  "accepted_responses": 11,
+  "rejected_responses": 67,
+  "accepted_unique_prompts": 4,
+  "rejected_unique_outputs": 63,
+  "api_error_events_logged": 1,
+  "usage": {
+    "input_tokens": 37281,
+    "output_tokens": 4274,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+  },
+  "cost_usd_from_logged_usage": 0.058651,
+  "deduplication": "PASS: one original output per prompt. FAIL: one original output per (prompt, output).",
+  "cost_note": "Usage includes all logged source responses before deduplication; not an invoice."
+}
