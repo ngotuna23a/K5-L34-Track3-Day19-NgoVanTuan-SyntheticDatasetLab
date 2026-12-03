@@ -13,23 +13,11 @@ Hai phần: **environment** (task + verifier) và **dataset** (sinh → chấm �
 
 ## Thành viên
 
-Họ tên đầy đủ và MSSV của mọi thành viên. Nhóm một người chỉ điền dòng 1; nhóm hai người để trống dòng 3.
-
-Vai do nhóm tự chia theo hai phần của lab:
-
-- **Environment:** task, `reset` / action / `step`, chỗ model làm việc.
-- **Verifier:** code trả PASS hoặc FAIL kèm lý do, và một ca đã thử lừa verifier (kết quả, và cách vá nếu lách được).
-- **Dataset và README:** số lượt sinh, số giữ, vài mẫu bị loại kèm lý do, giới hạn còn thiếu.
-
 | STT | Họ và tên | MSSV | Vai |
 | --: | --------- | ---- | --- |
 |   1 | Ngô Văn Tuân          | 2A202603630     | Environment, verifier, dataset và README (toàn bộ bài cá nhân) |
-|   2 |           |      |     |
-|   3 |           |      |     |
 
 ## Cá nhân
-
-Mỗi thành viên tự viết một mục bên dưới (chép mẫu, đổi tiêu đề thành họ tên không dấu và MSSV, ví dụ `## NguyenVanAn-20241234`).
 
 ## NgoVanTuan-2A202603630
 
@@ -64,8 +52,10 @@ Một lỗi mạng đã được retry thành công; lịch sử lỗi vẫn đ�
 - `python environment.py --seed 19 --level hard`: tái tạo task để xem prompt.
 - `data/pilot/`, `data/pilot_easy_json/`, `data/pilot_thinking/`, `data/calibration_small/`:
   task, config, raw response, mẫu PASS/FAIL và summary của 4 đợt thực tế.
-- `python evaluate.py --run data/pilot`, lặp lại với hai thư mục còn lại:
+- `python evaluate.py --run data/pilot`, lặp lại với ba thư mục còn lại:
   chấm lại và tính lại số giữ/loại, usage, chi phí offline, không cần API key.
 - `python build_dataset.py --runs data/pilot data/pilot_easy_json data/pilot_thinking data/calibration_small`:
   chấm lại toàn bộ và tạo `data/final/` offline; 78 response → 4 prompt PASS, 63 output FAIL khác nhau.
 - Đáp án tham chiếu của 10 task hard đã khớp khi kiểm độc lập bằng `Decimal`.
+- Đã kiểm chứng từ Git archive sạch, không `.env`/`ANTHROPIC_API_KEY`, chặn network:
+  53 tests PASS, summary của cả 4 run và dataset tổng hợp tái tạo khớp, raw log không đổi.

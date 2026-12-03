@@ -9,11 +9,17 @@ Chấm và tổng hợp lại offline, không cần key:
 python build_dataset.py --runs data/pilot data/pilot_easy_json data/pilot_thinking data/calibration_small
 ```
 
-## Việc bạn cần làm
+Đã kiểm chứng từ bản Git archive sạch bằng Python 3.13.9, không có `.env`,
+không có `ANTHROPIC_API_KEY` trong môi trường kiểm tra và đã chặn network: **53 tests PASS**;
+cả 4 summary và dataset tổng hợp được tái tạo khớp, raw log không đổi.
+
+## Sinh thêm qua API (tùy chọn)
+
+Bài đã có dataset và kết quả thật. Các bước sau chỉ cần khi muốn gọi model thêm;
+người chấm dùng các lệnh offline ở trên để tính lại số liệu.
 
 1. Chuẩn bị API key **trực tiếp của Anthropic**, có credit và quyền gọi Haiku 4.5.
    Tạo/quản lý key trong [Claude Console](https://platform.claude.com/settings/keys).
-   Nếu key qua OpenRouter hoặc dịch vụ khác, báo tên dịch vụ để đổi client trước khi chạy.
 2. Mở `.env` ở thư mục gốc repo, điền key sau dấu `=` rồi lưu:
 
    ```dotenv
